@@ -1,7 +1,7 @@
 
-# StudyByte (Edtech Project Using Mern Stack Technology)
+# EduSpark (Edtech Project Using Mern Stack Technology)
 
-📖StudyByte is a fully functional ed-tech platform that enables users to create, consume, and rate educational content.
+📖EduSpark is a fully functional ed-tech platform that enables users to create, consume, and rate educational content.
 
 * A seamless and 🚀interactive learning experience for students, making education more accessible and engaging.
 * A platform for instructors to showcase their expertise and connect with learners across the globe.
@@ -9,13 +9,13 @@
 
 ## 🟢 Live 
 
-StudyByte Live URL - https://studybyte.vercel.app/
+EduSpark Live URL - https://eduspark.vercel.app/
 
 ⚡ check email spam 📂 folder if you not received any OTP for signup.
 
 ## 🔥Installation
 
-1.  Clone Repository: `https://github.com/Sameerkhan9412/StudyByte.git`
+1.  Clone Repository: `https://github.com/Sameerkhan9412/EduSpark.git`
 2. Navigate to the project directory: `cd`
 3. Install dependencies for frontend : `npm install`
 4. navigate to server  and install dependencies:`npm install`
@@ -136,19 +136,19 @@ The scope of the project is to conceive, design, and implement an advanced EdTec
 <div style="display:flex; align-items:center;flex-wrap:wrap; justify-content:space-between">
     <div style="width:48%;text-align:center;">
         <h3>Signup</h3>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/sugnupPage.png?raw=true" alt="signup Image"/>
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/sugnupPage.png?raw=true" alt="signup Image"/>
     </div>
     <div style="width:48%;text-align:center">
         <h3>OTP</h3>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/OTP.png?raw=true" alt="OTP Image"/>
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/OTP.png?raw=true" alt="OTP Image"/>
     </div>
     <div style="width:48%;text-align:center">
         <h3>Reset Password</h3>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/resetPassword.png?raw=true" alt="Reset Password Image"/>
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/resetPassword.png?raw=true" alt="Reset Password Image"/>
     </div>
     <div style="width:48%;text-align:center">
         <h3>Login</h3>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/loginPage.png?raw=true" alt="Login Page Image"/>
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/loginPage.png?raw=true" alt="Login Page Image"/>
     </div>
 </div>
 
@@ -157,21 +157,21 @@ The scope of the project is to conceive, design, and implement an advanced EdTec
 ## Long Pages
 <p align="center">
 <span align="center">
-    <img width="30%" src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/HomePage%20(2).png?raw=true" title="Home Page">
+    <img width="30%" src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/HomePage%20(2).png?raw=true" title="Home Page">
 </span>
 <span>
 <!-- <h2>About Page</h2> -->
-<img width="30%" src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/AboutPage%20(2).png?raw=true" title="About Us Page">
+<img width="30%" src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/AboutPage%20(2).png?raw=true" title="About Us Page">
 </span>
 <!-- <h2>About Page</h2> -->
-<img width="30%" src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/contactPage%20(2).png?raw=true" title="contact us Page>"/>
+<img width="30%" src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/contactPage%20(2).png?raw=true" title="contact us Page>"/>
 </span>
 </p>
 
 ---
 
 ## Navbar
-<img width="100%" align="center" src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/Navbar.png?raw=true"  alt="navbar image" title="Navbar"/>
+<img width="100%" align="center" src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/Navbar.png?raw=true"  alt="navbar image" title="Navbar"/>
 
 ---
 
@@ -179,19 +179,19 @@ The scope of the project is to conceive, design, and implement an advanced EdTec
 <div style="display:flex ; gap:10px;width:100%; flex-wrap:wrap">
     <div style="width:48%">
         <h2 style="">Courses List</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/catalogPage.png?raw=true" alt="courses List">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/catalogPage.png?raw=true" alt="courses List">
     </div>
     <div style="width:48%">
         <h2 style="">Course Details</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/courseDetailsPage.png?raw=true" alt="course details">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/courseDetailsPage.png?raw=true" alt="course details">
     </div>
     <div style="width:48%">
         <h2 style="">Cart Page</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/cartPage.png?raw=true" alt="Cart Image">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/cartPage.png?raw=true" alt="Cart Image">
     </div>
     <div style="width:48%">
         <h2 style="">Payment Gateway</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/paymentGateway.png?raw=true" alt="Payment Gateway image">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/paymentGateway.png?raw=true" alt="Payment Gateway image">
     </div>
 </div>
 
@@ -202,19 +202,19 @@ The scope of the project is to conceive, design, and implement an advanced EdTec
 <div style="display:flex ; gap:10px;width:100%; flex-wrap:wrap">
     <div style="width:48%">
         <h2 style="">Profile</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/StudentDashboard.png?raw=true" alt="Profile">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/StudentDashboard.png?raw=true" alt="Profile">
     </div>
     <div style="width:48%">
         <h2 style="">Enrolled Courses</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/enrolledCourseList.png?raw=true" alt="Entrolled Courses">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/enrolledCourseList.png?raw=true" alt="Entrolled Courses">
     </div>
     <div style="width:48%">
         <h2 style="">Cart Page</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/lectureView.png?raw=true" alt="view course img">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/lectureView.png?raw=true" alt="view course img">
     </div>
     <div style="width:48%">
         <h2 style="">Rating By Student</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/Screenshot%20(451).png?raw=true" alt="Rating image">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/Screenshot%20(451).png?raw=true" alt="Rating image">
     </div>
 </div>
 
@@ -223,30 +223,30 @@ The scope of the project is to conceive, design, and implement an advanced EdTec
 <div style="display:flex ; gap:10px;width:100%; flex-wrap:wrap">
     <div style="width:48%">
         <h2 style="">Instructor Profile</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/myProfile.png?raw=true" alt="Instructor Profile">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/myProfile.png?raw=true" alt="Instructor Profile">
     </div>
     <div style="width:48%">
         <h2 style="">Instructor Dashboard</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/InstructorDashboard.png?raw=true" alt="Instructor Dashboard">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/InstructorDashboard.png?raw=true" alt="Instructor Dashboard">
     </div>
     <div style="width:48%">
         <h2 style="">Setting Profile</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/addNewCourse.png?raw=true" title="Create course img">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/addNewCourse.png?raw=true" title="Create course img">
     </div>
     <div style="width:48%">
         <h2 style="">Rating By Student</h2>
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/setting.png?raw=true" alt="Rating image">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/setting.png?raw=true" alt="Rating image">
     </div>
     <div style="width:48%">
     </div>
     <div style="width:48%">
-        <img src="https://github.com/Sameerkhan9412/StudyByte/blob/master/src/assets/Images/editUserProfile.png?raw=true" alt="Rating image">
+        <img src="https://github.com/Sameerkhan9412/EduSpark/blob/master/src/assets/Images/editUserProfile.png?raw=true" alt="Rating image">
     </div>
 </div>
 
 
 ## System Architecture
-The StudyByte  platform consists of three main components: the front end, the back end, and the database. The platform follows a client-server architecture, with the front end serving as the client and the back end and database serving as the server.
+The EduSpark  platform consists of three main components: the front end, the back end, and the database. The platform follows a client-server architecture, with the front end serving as the client and the back end and database serving as the server.
 
 ### Front-end:
 The front end of the platform is built using ReactJS, ReactJS allows for the creation of dynamic and responsive user interfaces, which are critical for providing an engaging learning experience to the students. The front end communicates with the back end using RESTful API calls.
@@ -258,10 +258,10 @@ The back end of the platform is built using NodeJS and ExpressJS,. The back end 
 The database for the platform is built using MongoDB, which is a NoSQL database that provides a flexible and scalable data storage solution. MongoDB allows for the storage of unstructured and semi-structured data. The database stores the course content, user data, and other relevant information related to the platform.
 
 ## Architecture Diagram:
-Here is a high-level diagram that illustrates the architecture of the StudyByte ed-tech platform:
+Here is a high-level diagram that illustrates the architecture of the EduSpark ed-tech platform:
 
 ## Frontend End:
-The front end of StudyByte has all the necessary pages that an ed-tech platform should have. Some of these pages are:
+The front end of EduSpark has all the necessary pages that an ed-tech platform should have. Some of these pages are:
 
 ### For Students:
 - Homepage: This page will have a brief introduction to the platform, as well as links to the course list and user details.
@@ -285,9 +285,9 @@ The front end of StudyByte has all the necessary pages that an ed-tech platform 
 To build the front end, we use frameworks and libraries such as ReactJS, We also use CSS and Tailwind, which are styling frameworks that help make the user interface look good and responsive. To manage the state of the application, we use Redux, which is a popular state management library for React.
 
 ## Backend:
-Description of the Back-end Architecture: StudyByte uses a monolithic architecture, with the backend built using Node.js and Express.js, and MongoDB as the primary database.
+Description of the Back-end Architecture: EduSpark uses a monolithic architecture, with the backend built using Node.js and Express.js, and MongoDB as the primary database.
 
-Features and Functionalities of the Back-end: The back end of StudyByte provides a range of features and functionalities, including:
+Features and Functionalities of the Back-end: The back end of EduSpark provides a range of features and functionalities, including:
 
 1. User authentication and authorization: Students and instructors can sign up and log in to the platform using their email addresses and password. The platform also supports OTP (One-Time Password) verification and forgot password functionality for added security.
 
@@ -295,11 +295,11 @@ Features and Functionalities of the Back-end: The back end of StudyByte provides
 
 3. Payment Integration: Students will purchase and enrol on courses by completing the checkout flow that is followed by Razorpay integration for payment handling.
 
-4. Cloud-based media management: StudyByte uses Cloudinary, a cloud-based media management service, to store and manage all media content, including images, videos, and documents.
+4. Cloud-based media management: EduSpark uses Cloudinary, a cloud-based media management service, to store and manage all media content, including images, videos, and documents.
 
 5. Markdown formatting: Course content in document format is stored in Markdown format, which allows for easier display and rendering on the front end.
 
-Frameworks, Libraries, and Tools used: The back end of StudyByte uses a range of frameworks, libraries, and tools to ensure its functionality and performance, including:
+Frameworks, Libraries, and Tools used: The back end of EduSpark uses a range of frameworks, libraries, and tools to ensure its functionality and performance, including:
 
 1. Node.js: Node.js is used as the primary framework for the back end.
 
@@ -314,15 +314,15 @@ Frameworks, Libraries, and Tools used: The back end of StudyByte uses a range of
 6. Mongoose: Mongoose is used as an Object Data Modeling (ODM) library, providing a way to interact with MongoDB using JavaScript
 
 ## Data Models and Database Schema:
-The back end of StudyByte uses a range of data models and database schemas to manage data, including:
+The back end of EduSpark uses a range of data models and database schemas to manage data, including:
 1. Student schema: Includes fields such as name, email, password, and course details for each student.
 2. Instructor schema: Includes fields such as name, email, password, and course details for each instructor.
 3. Course schema: Includes fields such as course name, description, instructor details, and media content.
 
-Overall, the back-end of StudyByte is designed to provide a robust and scalable solution for an ed-tech platform, with a focus on security, reliability, and ease of use. By using the right frameworks, libraries, and tools, we can ensure that the platform functions smoothly and provides an optimal user experience for all its users.
+Overall, the back-end of EduSpark is designed to provide a robust and scalable solution for an ed-tech platform, with a focus on security, reliability, and ease of use. By using the right frameworks, libraries, and tools, we can ensure that the platform functions smoothly and provides an optimal user experience for all its users.
 
 ## API Design:
-The StudyByte platform's API is designed following the REST architectural style. The API is implemented using Node.js and Express.js. It uses JSON for data exchange and follows standard HTTP request methods such as GET, POST, PUT, and DELETE. Sample list of API endpoints and their functionalities:
+The EduSpark platform's API is designed following the REST architectural style. The API is implemented using Node.js and Express.js. It uses JSON for data exchange and follows standard HTTP request methods such as GET, POST, PUT, and DELETE. Sample list of API endpoints and their functionalities:
 
 1. /api/auth/signup (POST) - Create a new user (student or instructor) account.
 2.  /api/auth/login (POST) – Log in using existing credentials and generate a JWT token.
@@ -348,4 +348,4 @@ The StudyByte platform's API is designed following the REST architectural style.
 15. DELETE /api/courses/🆔 Delete a course by ID
     -   Response: A success message indicating that the course has been deleted.
 
-In conclusion, the REST API design for the StudyByte ed-tech platform is a crucial part of the project. The API endpoints and their functionalities are designed to ensure seamless communication between the front-end and back-end of the application. By following RESTful principles, the API will be scalable, maintainable, and reliable. The sample API requests and responses provided above illustrate how each endpoint will function and what kind of data it will accept or return. With this API design, StudyByte will be able to provide a smooth user experience while ensuring security and stability.
+In conclusion, the REST API design for the EduSpark ed-tech platform is a crucial part of the project. The API endpoints and their functionalities are designed to ensure seamless communication between the front-end and back-end of the application. By following RESTful principles, the API will be scalable, maintainable, and reliable. The sample API requests and responses provided above illustrate how each endpoint will function and what kind of data it will accept or return. With this API design, EduSpark will be able to provide a smooth user experience while ensuring security and stability.

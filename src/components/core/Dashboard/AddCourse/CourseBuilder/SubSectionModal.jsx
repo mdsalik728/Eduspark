@@ -5,9 +5,11 @@ import { useDispatch } from 'react-redux';
 import { createSubSection, updateSubSection } from '../../../../../services/operations/courseDetailsAPI';
 import { setCourse } from '../../../../../slices/courseSlice';
 import { RxCross2 } from "react-icons/rx"
+import { AiOutlineBulb } from "react-icons/ai"
 import Upload from '../Upload';
 import IconBtn from '../../../../common/IconBtn';
 import { useSelector } from 'react-redux';
+import { apiConnector } from '../../../../../services/apiConnector';
 
 export default function SubSectionModal({
     modalData,
@@ -26,6 +28,7 @@ export default function SubSectionModal({
   
     const dispatch = useDispatch()
     const [loading, setLoading] = useState(false)
+    const [generatingQuiz, setGeneratingQuiz] = useState(false)
     const { token } = useSelector((state) => state.auth)
     const { course } = useSelector((state) => state.course)
   
@@ -115,6 +118,38 @@ export default function SubSectionModal({
       setLoading(false)
     }
   
+    const handleGenerateAIQuiz = async () => {
+      const currentDesc = getValues("lectureDesc") || "";
+      const currentTitle = getValues("lectureTitle") || "";
+      if(!currentDesc && !currentTitle) {
+        toast.error("Please enter a title or description first.");
+        return;
+      }
+      setGeneratingQuiz(true);
+      const toastId = toast.loading("Generating Quiz using Gemini...");
+      try {
+        // Note: Ensure you have created this route in your backend router (e.g., /course/generate-quiz)
+        const response = await apiConnector("POST", process.env.REACT_APP_BASE_URL + "/course/generate-quiz", {
+            text: `Lecture Title: ${currentTitle}\n\nLecture Description: ${currentDesc}`
+        }, {
+            Authorization: `Bearer ${token}`,
+        })
+
+        if(!response.data.success) {
+            throw new Error(response.data.message)
+        }
+
+        const quizContent = response.data.data;
+        setValue("lectureDesc", currentDesc + "\n\n--- 🤖 AI Assisted Quiz ---\n" + quizContent);
+        toast.success("AI Quiz Generated!");
+      } catch (error) {
+        console.error("AI Quiz Generation Error:", error)
+        toast.error("Failed to generate quiz")
+      }
+      setGeneratingQuiz(false);
+      toast.dismiss(toastId);
+    }
+
     return (
       <div className="fixed inset-0 z-[1000] !mt-0 grid h-screen w-screen place-items-center overflow-auto bg-white bg-opacity-10 backdrop-blur-sm">
         <div className="my-10 w-11/12 max-w-[700px] rounded-lg border border-richblack-400 bg-richblack-800">
@@ -180,6 +215,16 @@ export default function SubSectionModal({
                 </span>
               )}
             </div>
+            
+            {!view && (
+              <div className='flex justify-end'>
+                 <button type='button' onClick={handleGenerateAIQuiz} disabled={generatingQuiz || loading} className='flex items-center gap-2 text-yellow-50 hover:text-yellow-100 transition-all duration-200'>
+                    <AiOutlineBulb className='text-lg'/>
+                    {generatingQuiz ? "Generating Quiz..." : "Generate AI Quiz"}
+                 </button>
+              </div>
+            )}
+
             {!view && (
               <div className="flex justify-end">
                 <IconBtn

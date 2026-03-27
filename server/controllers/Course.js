@@ -245,7 +245,9 @@ exports.getFullCourseDetails = async (req, res) => {
         }
 
         let totalDurationInSeconds = 0
+        let totalSubSections = 0
         courseDetails.courseContent.forEach((content) => {
+            totalSubSections += content.SubSection.length
             content.SubSection.forEach((SubSection) => {
                 const timeDurationInSeconds = parseInt(SubSection.timeDuration)
                 totalDurationInSeconds += timeDurationInSeconds
@@ -259,6 +261,7 @@ exports.getFullCourseDetails = async (req, res) => {
             data: {
                 courseDetails,
                 totalDuration,
+                totalSubSections,
                 completedVideos: courseProgressCount ?. completedVideos ? courseProgressCount ?. completedVideos : []
             }
         })

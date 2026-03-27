@@ -202,14 +202,17 @@ exports.sendotp = async (req, res) => {
 			lowerCaseAlphabets: false,
 			specialChars: false,
 		});
-		const result = await OTP.findOne({ otp: otp });
-		// console.log("Result is Generate OTP Func");
-		// console.log("OTP", otp);
-		// console.log("Result", result);
+		let result = await OTP.findOne({ otp: otp });
+		console.log("Result is Generated OTP Func");
+		console.log("OTP", otp);
+		console.log("Result", result);
 		while (result) {
 			otp = otpGenerator.generate(6, {
 				upperCaseAlphabets: false,
+				lowerCaseAlphabets: false,
+				specialChars: false,
 			});
+			result = await OTP.findOne({ otp: otp });
 		}
 		const otpPayload = { email, otp };
 		const otpBody = await OTP.create(otpPayload);
@@ -220,8 +223,8 @@ exports.sendotp = async (req, res) => {
 			otp,
 		});
 	} catch (error) {
-		console.log(error.message);
-		return res.status(500).json({ success: false, error: error.message });
+		console.error("[sendotp] failed", error);
+		return res.status(500).json({ success: false, error: error.message || "OTP sending failed" });
 	}
 };
 
@@ -281,7 +284,7 @@ exports.changePassword = async (req, res) => {
 				error: error.message,
 			});
 		}
-		user.token=NULL;
+
 		// Return success response
 		return res
 			.status(200)

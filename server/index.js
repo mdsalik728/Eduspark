@@ -13,7 +13,7 @@ const {cloudinaryConnect}=require("./config/cloudinary");
 const fileUpload=require("express-fileupload");
 const dotenv=require("dotenv");
 dotenv.config();
-const PORT=process.env.PORT||3000;
+const PORT=process.env.PORT||4000;
 
 // connect databse
 database.connect();

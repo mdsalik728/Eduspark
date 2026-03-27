@@ -88,9 +88,8 @@ const Navbar = () => {
                                 <div className='absolute left-[50%] top-0 -z-10 h-6 w-6 translate-x-[80%] translate-y-[-40%] rotate-45 select-none rounded bg-richblack-5'>
                                 </div>
                                 {loading?(
-                                    <Spinner/>
-                                ):
-                                 subLinks.length>0 ? (
+                                    <Spinner/>)
+                                 : subLinks?.length > 0 ? (
                                         subLinks.map( (subLink, index) => (
                                                 <Link to={`catalog/${subLink.name.split(" ").join("-").toLowerCase()}`} key={index} className='rounded-lg bg-transparent py-4 pl-4 hover:bg-richblack-50'>
                                                     <p>{subLink.name}</p>
@@ -157,7 +156,7 @@ const Navbar = () => {
         </div>
 
         </ul>
-        <ul className='flex gap-x-6 text-richblack-25 max-md:hidden  ' id='mobileNav' >
+        <ul className='flex gap-x-6 text-richblack-25 max-md:hidden'>
         {
             NavbarLinks.map( (link, index) => (
                  <li key={index}>
@@ -180,7 +179,7 @@ const Navbar = () => {
                                     // <Spinner/>
                                     <div>loading...</div>
                                 ):
-                                 subLinks.length>0 ? (
+                                 subLinks?.length > 0 ? (
                                         subLinks.map( (subLink, index) => (
                                                 <Link to={`catalog/${subLink.name.split(" ").join("-").toLowerCase()}`} key={index} className='rounded-lg bg-transparent py-4 pl-4 hover:bg-richblack-50'>
                                                     <p>{subLink.name}</p>

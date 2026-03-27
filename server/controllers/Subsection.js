@@ -2,6 +2,8 @@
 const Section = require("../models/Section");
 const SubSection = require("../models/SubSection");
 const { uploadImageToCloudinary } = require("../utils/imageUploader");
+const { GoogleGenerativeAI } = require("@google/generative-ai");
+require("dotenv").config();
 
 // Create a new sub-section for a given section
 exports.createSubSection = async (req, res) => {
@@ -51,6 +53,37 @@ exports.createSubSection = async (req, res) => {
       })
     }
   }
+
+exports.generateAIQuiz = async (req, res) => {
+  try {
+    const { text } = req.body;
+    if (!text) {
+      return res.status(400).json({ success: false, message: "Text content is required" });
+    }
+
+    const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+
+    const prompt = `Based on the following lecture content, generate a short quiz with 2-3 multiple choice or true/false questions. Format it clearly with questions and options. \n\nLecture Content:\n${text}`;
+
+    const result = await model.generateContent(prompt);
+    const response = await result.response;
+    const quizContent = response.text();
+
+    return res.status(200).json({
+      success: true,
+      data: quizContent,
+      message: "Quiz generated successfully",
+    });
+  } catch (error) {
+    console.error("Error generating quiz:", error);
+    return res.status(500).json({
+      success: false,
+      message: "Internal server error",
+      error: error.message,
+    });
+  }
+};
   
   exports.updateSubSection = async (req, res) => {
     try {

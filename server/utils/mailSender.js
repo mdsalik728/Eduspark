@@ -1,32 +1,32 @@
 const nodemailer = require("nodemailer");
 
 const mailSender = async (email, title, body) => {
-    console.log("hello iam mail sender")
-    console.log(process.env.MAIL_HOST)
-    console.log(process.env.MAIL_USER)
-    console.log(process.env.MAIL_PASS)
-    try{
-            let transporter = nodemailer.createTransport({
-                host:process.env.MAIL_HOST,
-                auth:{
-                    user: process.env.MAIL_USER,
-                    pass: process.env.MAIL_PASS,
-                }
-            })
+    console.log("[mailSender] init", { host: process.env.MAIL_HOST, user: process.env.MAIL_USER })
 
+    const transporter = nodemailer.createTransport({
+        host: process.env.MAIL_HOST,
+        port: process.env.MAIL_PORT ? Number(process.env.MAIL_PORT) : 587,
+        secure: process.env.MAIL_SECURE === "true", // true for 465, false for other ports
+        auth: {
+            user: process.env.MAIL_USER,
+            pass: process.env.MAIL_PASS,
+        },
+    })
 
-            let info = await transporter.sendMail({
-                from: 'StudyByte ||  by Sameer khan',
-                to:`${email}`,
-                subject: `${title}`,
-                html: `${body}`,
-            })
-            console.log(info);
-            return info;
-    }
-    catch(error) {
-        console.log(error.message);
-        console.log("hiii")
+    const fromAddress = process.env.MAIL_FROM || process.env.MAIL_USER
+
+    try {
+        const info = await transporter.sendMail({
+            from: fromAddress,
+            to: email,
+            subject: title,
+            html: body,
+        })
+        console.log("[mailSender] email sent", info)
+        return info
+    } catch (error) {
+        console.error("[mailSender] sendMail failed", error)
+        throw error
     }
 }
 

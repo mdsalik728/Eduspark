@@ -36,7 +36,12 @@ export function sendOtp(email, navigate) {
      
     } catch (error) {
       console.log("SENDOTP API ERROR............", error)
-      toast.error("Could Not Send OTP")
+      const serverMessage =
+        error?.response?.data?.message ||
+        error?.response?.data?.error ||
+        error?.message ||
+        "Could Not Send OTP"
+      toast.error(serverMessage)
     }
     dispatch(setLoading(false))
   }

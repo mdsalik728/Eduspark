@@ -1,7 +1,8 @@
 // Import the required modules
 const express = require("express")
 const router = express.Router()
-
+// Importing Middlewares
+const { auth, isInstructor, isStudent, isAdmin } = require("../middlewares/auth")
 // Import the Controllers
 
 // Course Controllers Import
@@ -23,6 +24,24 @@ const {
   categoryPageDetails,
 } = require("../controllers/Category")
 
+// Import the generateAIQuiz controller from the Subsection controller file
+const { generateAIQuiz } = require("../controllers/Subsection")
+
+// ... existing imports (auth middleware, etc.) ...
+
+// **********************************************************************************
+//                                      Course Routes
+// **********************************************************************************
+
+// ... existing routes ...
+
+// Add this line to register the AI Quiz Generation route
+// Ensure 'auth' and 'isInstructor' middlewares are used to protect this route
+router.post("/generate-quiz", auth, isInstructor, generateAIQuiz)
+
+// ... export router ...
+
+
 // Sections Controllers Import
 const {
   createSection,
@@ -43,8 +62,7 @@ const {
 } = require("../controllers/courseProgress");
 
 
-// Importing Middlewares
-const { auth, isInstructor, isStudent, isAdmin } = require("../middlewares/auth")
+
 
 // ********************************************************************************************************
 //                                      Course routes
